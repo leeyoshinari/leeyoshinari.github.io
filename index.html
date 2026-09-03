@@ -8,15 +8,15 @@
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <script>
-    if ('serviceWorker' in navigator) {
-      window.addEventListener('load', () => {
-        navigator.serviceWorker.register('/sw.js').then(registration => {
-          console.log('SW registered: ', registration);
-        }).catch(registrationError => {
-          console.log('SW registration failed: ', registrationError);
-        });
-      });
-    }
+    // if ('serviceWorker' in navigator) {
+    //   window.addEventListener('load', () => {
+    //     navigator.serviceWorker.register('/sw.js').then(registration => {
+    //       console.log('SW registered: ', registration);
+    //     }).catch(registrationError => {
+    //       console.log('SW registration failed: ', registrationError);
+    //     });
+    //   });
+    // }
   </script>
   <title>Leeyoshinari</title>
   <link rel="stylesheet" href="/css/main.css">
@@ -35,6 +35,17 @@
         </nav>
       </div>
       <div class="post-list post">
+        <a class="post-card post" href="/p/987654337.html">
+          <article class="md-text">
+            <h2 class="post-title">免费视频会员-SSSVIP</h2>
+            <div class="excerpt">
+              <p>免费看腾讯视频、爱奇艺视频、优酷视频、B站视频</p>
+            </div>
+            <div class="meta cap">
+              <span class="cap post-meta"><img src="/img/post-date.svg" alt=""><time datetime="2026-08-17T16:30:00.000Z">2026-08-17</time></span>
+            </div>
+          </article>
+        </a>
         <a class="post-card post" href="/p/987654336.html">
           <article class="md-text">
             <h2 class="post-title">A股短线交易之AI自动化交易</h2>
@@ -42,7 +53,7 @@
               <p>真金白银实战分享 A股短线交易之AI自动化交易</p>
             </div>
             <div class="meta cap">
-              <span class="cap post-meta"><img src="/img/post-date.svg" alt=""><time datetime="2026-06-27T16:30:00.000Z">2026-02-13</time></span>
+              <span class="cap post-meta"><img src="/img/post-date.svg" alt=""><time datetime="2026-06-27T16:30:00.000Z">2026-06-27</time></span>
             </div>
           </article>
         </a>

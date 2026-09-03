@@ -7,6 +7,7 @@ export function createLeft() {
       <widget class="widget-wrapper post-list">
           <div class="widget-header dis-select"><span class="name" style="font-weight: bold;">墙裂推荐</span></div>
           <div class="widget-body fs14">
+          <a class="item title" href="/p/987654337.html"><span class="title">免费视频会员-SSSVIP</span></a>
           <a class="item title" href="/p/987654323.html"><span class="title">自建家庭 KTV</span></a>
           <a class="item title" href="/p/987654336.html"><span class="title">A股短线交易之AI自动化交易</span></a>
           <a class="item title" href="/p/987654327.html"><span class="title">搭建自己的 AI 会话应用</span></a>
@@ -63,7 +64,7 @@ export function createDefaultRight() {
 export function createFootNote() {
   const ele = document.createElement('div');
   ele.classList.add('text');
-  ele.innerHTML = `<center><span>leeyoshinari  ·  共发表 20 篇 Blogs</span><br></center>`;
+  ele.innerHTML = `<center><span>leeyoshinari  ·  共发表 25 篇 Blogs</span><br></center>`;
   return ele;
 }
 

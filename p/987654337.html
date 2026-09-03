@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>SSSVIP</title>
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="shortcut icon" href="/img/favicon.ico">
+  <script type="text/javascript" src="/js/jquery.min.js"></script>
+  <link rel="stylesheet" href="/css/viewer.min.css">
+  <script type="text/javascript" src="/js/viewer.min.js"></script>
+</head>
+<body>
+  <div class="l_body s:aa content tech" id="start" layout="post" >
+    <aside class="l_left"></aside>
+    <div class="l_main" id="main">
+      <header class="header mobile-only"></header>
+      <div class="article banner top"><div class="content"><div class="bottom only-title"><div class="text-area">
+        <h1 class="text title"><span>免费视频会员-SSSVIP</span></h1>
+      </div><div class="publish-date"><span>发布时间: 2026-09-03</span><span class="copy-right">版权</span></div><div class="copyright-content"></div></div></div></div>
+      <article class="md-text content">
+        <p>国内的各大视频网站，很多人看视频都会花钱开会员，但是有的视频只在某个视频平台独播，如果你没有这个平台的会员，那就只能干瞪眼，或者去开会员；而对于超前点播和单片付费的视频，你有会员也不行，还需要再花钱，国内的这些视频平台就是这么恶心。</p>
+        <p>我之前一直都是在电脑上免费看视频的，而现在基本上就只用投影仪看视频，不想用电脑投屏看了，所以就有了强烈要做一个免费看视频的APP的需求。我这样做不是不支持正版，而是国内的各大视频平台除了各种恶心人的操作外，更可恶的是在局域网的保护下，国内很多需要会员才能看的电视剧、电影和综艺，在国外都是无广告免费看的（更气人的是这些视频都是官方账号发布的免费视频，不是不知名的小号偷偷转发的），这简直就是妥妥的双标和崇洋媚外，我们都应该尽自己的绵薄之力抵制不良商家。</p>
+        <p>这个APP仅支持 Android 操作系统（Android 8.0及以上版本），只支持 Android 手机和 Android TV（智能电视和投影仪）。特别提醒：因为Android TV（智能电视和投影仪）的性能远比手机性能差，这个 APP 的使用体验在手机上比较好，在 Android TV 使用体验就要差很多，实在优化不了了。</p>
+        <p>APP实现逻辑：APP只是一个框架，在这个框架里，加载并渲染了各个视频平台官网页面；当需要看视频的时候，也是加载网页播放视频。所以，这个APP的视频内容来自官方网站，视频播放来自第三方网站（我们不生产视频，我们只是视频的搬运工）。这个APP最外层是Android框架，通过外部操作来和网页交互会有很多限制和不便，所以这个APP有很多影响用户体验的地方，但是可以免费且方便的看视频，还要什么自行车呢。</p>
+        <p>打开APP后，页面上方可以切换不同的视频平台，当前支持腾讯视频、爱奇艺视频、优酷视频、B站视频。这里页面是直接加载官方网站的内容（和PC上浏览器打开官网的内容一样），这就是为什么在 Android TV 使用体验差的原因了，因为官网加载了很多很多资源，严重影响Android TV的性能。</p>
+        <img src="/img/svip/home.jpg" alt="home.jpg" loading="lazy" />
+        <p>在页面上找到想看的视频，点击后进入视频播放页面，如下图。如果是电视剧，可以点击不同的集。</p>
+        <img src="/img/svip/play.jpg" alt="player.jpg" loading="lazy" />
+        <p>此时页面左上角会出现“VIP立即解析播放”按钮，点击这个按钮会弹窗展示不同的解析线路，如下图。特别提示：这里的解析视频，全部使用的是第三方的解析视频地址，这种技术含量高的事情我是不会做的。第三方解析视频是免费的，免费的肯定会有广告，会有一些不好的广告，如果出现广告，请直接忽视并返回关闭页面，如果你因对广告感兴趣而造成自身一些损失的话，本 APP 概不负责。不过请放心广告很少，一般只有第一次使用会出现广告，且直接无视广告不会造成任何损失的。</p>
+        <img src="/img/svip/vip.jpg" alt="vip.jpg" loading="lazy" />
+        <p>选择解析线路后，点击确定就可以看视频了。如果一个线路不能解析视频，就换一个线路，如果都不行，就换一个视频平台（例如在腾讯视频看某个视频解析失败，那就去爱奇艺上看看）。如果全部试了都不行的话，那就是线路失效了，可以反馈一下，需要进行软件更新。</p>
+        <p><span style="font-weight:bold;">搜索视频：</span>支持在各个视频平台搜索视频，但是和在网页上操作不一样。点击输入框，会出现一个弹窗，在弹窗中输入内容后，点击确定即可把文字输入到页面的输入框中了。对于腾讯视频这种输入文字后会自动触发搜索，用户体验较好；而对于爱奇艺、优酷、B站，输入后需要手动点击搜索按钮，此时会再次触发弹窗，直接点击取消就可以了，这个用户体验就比较差，不同的平台的搜索输入框逻辑完全不一样，很难兼顾到方方面面。</p>
+        <p>还有一个对于 Android TV 用户需要注意的问题：由于国内很多智能电视/投影仪的企业都不怎么用心做系统，基本上所有设备的操作系统都是上古的版本，特别是系统中的组件只要不报错就不会更新。由于前三个视频解析线路使用了最新的技术，上古版本的操作系统不支持，只能使用后两个解析线路，（有解决方案，但是成本很高，且性能不好的设备根本带不动）。Android 手机用户基本不受影响，除非你的手机是十年前的。</p>
+        <p style="color:red;font-weight:bold;"><a href="https://github.com/leeyoshinari/sssvip/releases" target="_blank" style="font-weight:bold;">点我快去下载APP使用吧。</a>免责声明：请你务必忽略视频中的任何广告，你也要清楚并能够负责自己沉迷广告后的后果。任何损失本APP概不负责。</p>
+        <hr style="margin-top: 3em;">
+        <div class="article-footer fs14"></div>
+      </article>
+      <footer class="page-footer footnote"><hr></footer>
+      <div class="main-mask" onclick="sidebar.dismiss()"></div>
+    </div>
+    <aside class="l_right"></aside>
+  </div>
+</body>
+<script type="module">
+  import { createLeft, createFootNote, createMobileHeader, createDonate, createDefaultRight, createFloatPanel } from '/js/template.js';
+  document.getElementsByClassName('l_left')[0].appendChild(createLeft());
+  document.getElementsByClassName('header mobile-only')[0].appendChild(createMobileHeader());
+  document.getElementsByClassName('article-footer fs14')[0].appendChild(createDonate());
+  document.getElementsByClassName('page-footer footnote')[0].appendChild(createFootNote());
+  document.getElementsByClassName('l_right')[0].appendChild(createDefaultRight());
+  document.getElementById('start').appendChild(createFloatPanel());
+  let hitokoto = document.createElement('script');
+  hitokoto.type = "text/javascript";
+  hitokoto.src = "https://v1.hitokoto.cn/?/?c=b&encode=js&select=%23hitokoto";
+  document.getElementsByClassName('l_right')[0].appendChild(hitokoto);
+</script>
+<script type="text/javascript" src="/js/main.js"></script>
+<script type="text/javascript" src="/js/autoload.js"></script>
+</html>
