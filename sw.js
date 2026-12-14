@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sw-09-03';
+const CACHE_NAME = 'sw-12-03';
 
 const urlsToCache = [
   '/', '/img/donate.jpg'
