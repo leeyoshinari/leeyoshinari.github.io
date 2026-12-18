@@ -1,64 +1,19 @@
 {
   "mouseover": [{
-    "selector": ".logo-wrap",
-    "text": ["笑，只是一个表情，与快乐无关。", "生活，就是过了今天等明天而已。"]
-  }, {
-    "selector": "#waifu-tool-asteroids",
-    "text": ["要不要来玩飞机大战？", "这个按钮上写着「不要点击」。", "怎么，你想来和我玩个游戏？", "听说这样可以蹦迪！"]
-  }, {
-    "selector": "#waifu-tool-switch-model",
-    "text": ["你是不是不爱人家了呀，呜呜呜～", "要见见我的姐姐嘛？", "想要看我妹妹嘛？", "要切换看板娘吗？"]
-  }, {
-    "selector": "#waifu-tool-switch-texture",
-    "text": ["喜欢换装 PLAY 吗？", "这次要扮演什么呢？", "变装！", "让我们看看接下来会发生什么！"]
-  }, {
-    "selector": "#waifu-tool-photo",
-    "text": ["你要给我拍照呀？一二三～茄子～", "要不，我们来合影吧！", "保持微笑就好了～"]
-  }, {
-    "selector": "#waifu-tool-info",
-    "text": ["想要知道更多关于我的事么？", "这里记录着我搬家的历史呢。", "你想深入了解我什么呢？"]
-  }, {
-    "selector": "#waifu-tool-quit",
-    "text": ["到了要说再见的时候了吗？", "呜呜 QAQ 后会有期……", "不要抛弃我呀……", "我们，还能再见面吗……", "哼，你会后悔的！"]
-  }, {
-    "selector": ".menu-item-home a",
-    "text": ["点击前往首页，想回到上一页可以使用浏览器的后退功能哦。", "点它就可以回到首页啦！", "回首页看看吧。"]
+    "selector": ".logo-wrap .title",
+    "text": ["笑，只是一个表情，与快乐无关。", "生活，就是过了今天等明天而已。", "今天的事情不必今天做完，万一活不到明天呢！", "人生无非是笑笑人家，再让人家笑笑而已！"]
   }, {
     "selector": ".menu-item-about a",
     "text": ["你想知道我家主人是谁吗？", "这里有一些关于我家主人的秘密哦，要不要看看呢？", "发现主人出没地点！"]
   }, {
-    "selector": ".menu-item-tags a",
-    "text": ["点击就可以看文章的标签啦！", "点击来查看所有标签哦。"]
-  }, {
-    "selector": ".menu-item-categories a",
-    "text": ["文章都分类好啦～", "点击来查看文章分类哦。"]
-  }, {
-    "selector": ".menu-item-archives a",
-    "text": ["翻页比较麻烦吗，那就来看看文章归档吧。", "文章目录都整理在这里啦！"]
-  }, {
-    "selector": ".menu-item-friends a",
-    "text": ["这是我的朋友们哦ヾ(◍°∇°◍)ﾉﾞ", "要去大佬们的家看看吗？", "要去拜访一下我的朋友们吗？"]
-  }, {
-    "selector": ".menu-item-search a",
-    "text": ["找不到想看的内容？搜索看看吧！", "在找什么东西呢，需要帮忙吗？"]
-  }, {
-    "selector": ".menu-item a",
-    "text": ["快看看这里都有什么呢？"]
-  }, {
-    "selector": ".site-author",
+    "selector": ".logo-wrap .avatar",
     "text": ["我家主人好看吗？", "这是我家主人(*´∇｀*)"]
   }, {
-    "selector": ".site-state",
-    "text": ["这是文章的统计信息～", "要不要点进去看看？"]
-  }, {
-    "selector": ".feed-link a",
-    "text": ["这里可以使用 RSS 订阅呢！", "利用 feed 订阅器，就能快速知道博客有没有更新了呢。"]
-  }, {
     "selector": ".copy-right",
-    "text": ["要记得规范转载哦。", "所有文章均采用 CC BY-NC-ND 4.0 许可协议～", "转载前要先注意下文章的版权协议呢。"]
+    "text": ["所有文章均采用 CC BY-NC-ND 4.0 许可协议～", "转载前要先注意下文章的版权协议呢。"]
   }, {
-    "selector": ".links-of-author",
-    "text": ["这里是主人的常驻地址哦。", "这里有主人的联系方式！"]
+    "selector": ".connect-info",
+    "text": ["快来和我的主人交个好朋友吧", "这是主人的联系方式哦！"]
   }, {
     "selector": ".leftbar-toggle",
     "text": ["点它可以打开左侧抽屉页哦～"]
@@ -73,7 +28,7 @@
     "text": ["点它就可以回到首页啦！"]
   }, {
     "selector": ".social[title^='Github']",
-    "text": ["点它就可以去看主人的开源仓库了！"]
+    "text": ["想去看主人的开源仓库吗？"]
   }, {
     "selector": ".social[title^='关于我']",
     "text": ["这里有一些关于我家主人的秘密哦，要不要看看呢？"]
@@ -81,84 +36,24 @@
     "selector": ".social[title^='浅色/深色']",
     "text": ["点它就可以切换浅色模式和深色模式啦～"]
   }, {
-    "selector": "a[href^='mailto']",
-    "text": ["邮件我会及时回复的！", "点击就可以发送邮件啦～"]
-  }, {
-    "selector": "a[href^='/tags/']",
-    "text": ["要去看看 <span>{text}</span> 标签么？", "点它可以查看此标签下的所有文章哟！"]
-  }, {
-    "selector": "a[href^='/categories/']",
-    "text": ["要去看看 <span>{text}</span> 分类么？", "点它可以查看此分类下的所有文章哟！"]
-  }, {
-    "selector": ".post-title-link",
-    "text": ["要看看 <span>{text}</span> 这篇文章吗？"]
-  }, {
-    "selector": "a[rel='contents']",
-    "text": ["点击来阅读全文哦。"]
-  }, {
-    "selector": "a[itemprop='discussionUrl']",
-    "text": ["要去看看评论吗？"]
-  }, {
-    "selector": ".beian a",
-    "text": ["我也是有户口的人哦。", "我的主人可是遵纪守法的好主人。"]
-  }, {
-    "selector": ".container a[href^='http'], .nav-link .nav-text",
-    "text": ["要去看看 <span>{text}</span> 么？", "去 <span>{text}</span> 逛逛吧。", "到 <span>{text}</span> 看看吧。"]
-  }, {
     "selector": ".widget-footer .top",
     "text": ["又要回到最初的起点咯～", "要回到开始的地方么？"]
   }, {
     "selector": ".donate-icon",
-    "text": ["要打赏我嘛？好期待啊～"]
+    "text": ["要请我喝奶茶嘛？好期待啊～"]
   }, {
     "selector": "#needsharebutton-postbottom .btn",
     "text": ["好东西要让更多人知道才行哦。", "觉得文章有帮助的话，可以分享给更多需要的朋友呢。"]
-  }, {
-    "selector": ".post-nav-item a[rel='next']",
-    "text": ["来看看下一篇文章吧。", "点它可以看下一篇文章哦！", "要翻到下一篇文章吗？"]
-  }, {
-    "selector": ".post-nav-item a[rel='prev']",
-    "text": ["来看看上一篇文章吧。", "点它可以看上一篇文章哦！", "要翻到上一篇文章吗？"]
-  }, {
-    "selector": ".extend.next",
-    "text": ["去下一页看看吧。", "点它可以前进哦！", "要翻到下一页吗？"]
-  }, {
-    "selector": ".extend.prev",
-    "text": ["去上一页看看吧。", "点它可以后退哦！", "要翻到上一页吗？"]
-  }, {
-    "selector": "input.vnick",
-    "text": ["该怎么称呼你呢？", "留下你的尊姓大名！"]
-  }, {
-    "selector": ".vmail",
-    "text": ["留下你的邮箱，不然就是无头像人士了！", "记得设置好 Gravatar 头像哦！", "为了方便通知你最新消息，一定要留下邮箱！"]
-  }, {
-    "selector": ".vlink",
-    "text": ["快快告诉我你的家在哪里，好让我去参观参观！"]
-  }, {
-    "selector": ".veditor",
-    "text": ["想要去评论些什么吗？", "要说点什么吗？", "觉得博客不错？快来留言和主人交流吧！"]
-  }, {
-    "selector": ".vcontrol a",
-    "text": ["你会不会熟练使用 Markdown 呀？", "使用 Markdown 让评论更美观吧～"]
-  }, {
-    "selector": ".vemoji-btn",
-    "text": ["要插入一个萌萌哒的表情吗？", "要来一发表情吗？"]
-  }, {
-    "selector": ".vpreview-btn",
-    "text": ["要预览一下你的发言吗？", "快看看你的评论有多少负熵！"]
-  }, {
-    "selector": ".vsubmit",
-    "text": ["评论没有审核，要对自己的发言负责哦～", "要提交了吗，请耐心等待回复哦～"]
-  }, {
-    "selector": ".vcontent",
-    "text": ["哇，快看看这个精彩评论！", "如果有疑问，请尽快留言哦～"]
   }],
   "click": [{
     "selector": ".logo-wrap .title",
     "text": ["今天的事情不必今天做完，万一活不到明天呢！"]
   }, {
-    "selector": ".vsubmit",
-    "text": ["输入验证码就可以提交评论啦～"]
+    "selector": ".copy-right",
+    "text": ["要记得规范转载哦。"]
+  }, {
+    "selector": ".toc-link",
+    "text": ["哇哦，原来你要看 <span>{text}</span> 这个章节哦～"]
   }],
   "seasons": [{
     "date": "01/01",
@@ -195,7 +90,7 @@
     "text": "今年的<span>双十一</span>是和谁一起过的呢～"
   }, {
     "date": "12/20-12/31",
-    "text": "这几天是<span>圣诞节</span>，主人肯定又去剁手买买买了～"
+    "text": "这几天是<span>圣诞节</span>，今年吃苹果了吗～"
   }],
   "time": [{
     "hour": "6-7",
@@ -234,14 +129,14 @@
   "message": {
     "default": ["好久不见，时间过得好快呢……", "大坏蛋！你都多久没理人家了呀，嘤嘤嘤～", "嗨～快来逗我玩吧！", "拿小拳拳锤你胸口！", "你是不是不爱人家了呀，呜呜呜～", "好无聊哦，你都不陪我玩！", "人家想和你玩嘛~", "如果这辈子只能陪着你，那……也不是不行啦!", "快看快看，我今天可爱吗？"],
     "console": "哈哈，你打开了控制台，是想要看看我的小秘密吗？",
-    "copy": "你都复制了些什么呀，转载要记得加上出处哦！",
+    "copy": "哼！快告诉我你都复制了些什么",
     "visibilitychange": "哇，你终于回来了～就知道你离不开我",
     "changeSuccess": "我的新衣服好看嘛？",
     "changeFail": "我还没有其他衣服呢！",
     "photo": "照好了嘛，是不是很可爱呢？",
     "goodbye": "愿你有一天能与重要的人重逢。",
     "hitokoto": "这句一言来自 <span>「$1」</span>，是 <span>$2</span> 在 hitokoto.cn 投稿的。",
-    "welcome": "欢迎阅读<span>「$1」</span>",
+    "welcome": "",
     "referrer": "Hello！来自 <span>$1</span> 的朋友",
     "hoverBody": ["干嘛呢你，快把手拿开～～", "鼠…鼠标放错地方了！", "你要干嘛呀？", "你再乱摸，我就要顺着网线爬过去亲你咯！", "怕怕(ノ≧∇≦)ノ", "非礼呀！救命！", "这样的话，只能使用武力了！", "我要生气了哦", "不要动手动脚的！", "真…真的是不知羞耻！", "烦死了，别碰我啦！", "好痒呀，别闹啦，咯咯咯……"],
     "tapBody": [["是…是不小心碰到了吧…", "如果你能送我一杯奶茶，我就原谅你刚才的失礼", "你是不是在偷偷暗恋我呀？说实话！", "再摸的话我可要报警了！⌇●﹏●⌇", "110 吗，这里有个变态一直在摸我(ó﹏ò｡)", "不要摸我了，我会告诉老婆来打你的！", "干嘛动我呀！小心我咬你！", "别摸我，有什么好摸的！", "哼，既然你这么想摸，那就罚你陪我一整天！", "疼疼疼！轻点呀，笨蛋！", "这就是你对待淑女的方式吗？"]]
