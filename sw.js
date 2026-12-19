@@ -1,3 +1,4 @@
+const VERSION_CACHE = 'sw-version-12-18';
 const CACHE_NAME = 'sw-static-v1';
 
 // 安装时立即下载的文件：只放一两个关键文件；留空 [] 则安装时 0 下载
@@ -42,7 +43,7 @@ self.addEventListener('activate', event => {
     caches.keys().then(cacheNames => {
       return Promise.all(
         cacheNames.map(cacheName => {
-          if (cacheName !== CACHE_NAME && cacheName.startsWith('sw-')) {
+          if (cacheName !== CACHE_NAME && cacheName !== VERSION_CACHE && cacheName.startsWith('sw-')) {
             return caches.delete(cacheName);
           }
         })
@@ -59,20 +60,21 @@ self.addEventListener('fetch', (event) => {
   if (
     event.request.method !== 'GET' ||
     url.origin !== self.location.origin ||
-    !shouldCache(url.pathname)
+    event.request.headers.has('range')
   ) {
     return;
   }
+  const cacheName = shouldCache(url.pathname) ? CACHE_NAME : VERSION_CACHE;
   event.respondWith(
-    caches.match(event.request).then((cachedResponse) => {
+    caches.match(event.request, { cacheName }).then((cachedResponse) => {
       if (cachedResponse) {
         return cachedResponse;
       }
 
       return fetch(event.request).then((networkResponse) => {
-        if (networkResponse && networkResponse.status === 200 && networkResponse.type === 'basic') {
+        if (networkResponse && networkResponse.ok && networkResponse.type === 'basic') {
           const clonedResponse = networkResponse.clone();
-          caches.open(CACHE_NAME).then((cache) => {
+          caches.open(cacheName).then((cache) => {
             cache.put(event.request, clonedResponse);
           });
         }
