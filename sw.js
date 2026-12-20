@@ -1,4 +1,4 @@
-const VERSION_CACHE = 'sw-version-12-18';
+const VERSION_CACHE = 'sw-version-12-19';
 const CACHE_NAME = 'sw-static-v1';
 
 // 安装时立即下载的文件：只放一两个关键文件；留空 [] 则安装时 0 下载
